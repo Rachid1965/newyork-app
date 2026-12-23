@@ -8,4 +8,4 @@ Données : `data/live/nyc.json` et `data/selection/nyc.json` du dépôt Rachid19
 
 ## Droits
 
-© 2026 Christophe Bey – MetropoleInTheAir. Tous droits réservés, sauf données ouvertes et éléments de tiers : voir [LICENSE.md](LICENSE.md).
+© 2026 MetropoleInTheAir. Tous droits réservés, sauf données ouvertes et éléments de tiers : voir [LICENSE.md](LICENSE.md).
