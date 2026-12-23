@@ -1,6 +1,6 @@
 # NewYorkInTheAir
 
-What's on in New York and nearby, in 5 languages. Appli de la famille MetropoleInTheAir. Essai privé, non annoncé.
+What's on in New York and nearby, in 5 languages. Appli de la famille MetropoleInTheAir.
 
 Adresse : https://newyork.metropoleintheair.com
 
